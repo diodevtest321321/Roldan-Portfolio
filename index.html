@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roldan Dio Portfolio</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1A1A1A;
+      color: #F1F1F1;
+    }
+    header {
+      background-color: #000;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #B97C4A;
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .btn {
+      margin: 1rem 0.5rem;
+      padding: 0.6rem 1.2rem;
+      border: 2px solid #B97C4A;
+      color: #F1F1F1;
+      background: transparent;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background-color: #B97C4A;
+      color: #1A1A1A;
+    }
+    section {
+      padding: 2rem 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      color: #B97C4A;
+      border-bottom: 2px solid #B97C4A;
+      padding-bottom: 0.5rem;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .skill {
+      background-color: #2F2F2F;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .skill i {
+      color: #B97C4A;
+      font-size: 1.3rem;
+      min-width: 20px;
+    }
+    .job {
+      background-color: #2F2F2F;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid #B97C4A;
+      border-radius: 5px;
+    }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 3px solid #B97C4A;
+    }
+    /* Character References */
+    .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .ref-card {
+      background-color: #2F2F2F;
+      padding: 1rem;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .ref-header { display: flex; align-items: center; gap: 0.6rem; }
+    .ref-header i { color: #B97C4A; font-size: 1.2rem; }
+    .ref-name { font-weight: 600; color: #F1F1F1; }
+    .ref-role { color: #bbb; font-size: 0.95rem; }
+    .ref-contact a { color: #B97C4A; text-decoration: none; }
+    .ref-contact a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Replace profile.jpg with your picture -->
+    <img src="profile.jpg" alt="Roldan Dio Profile Picture" class="profile-pic" />
+    <h1>Roldan Dio</h1>
+    <p>QA Tester & Virtual Assistant</p>
+    <a href="#" class="btn">Download Resume</a>
+    <a href="mailto:roldandeeyow@gmail.com" class="btn">Contact Me</a>
+  </header>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill"><i class="fa-solid fa-laptop-code"></i> Web Application Testing</div>
+      <div class="skill"><i class="fa-solid fa-object-group"></i> Functional & UI Testing</div>
+      <div class="skill"><i class="fa-solid fa-rotate"></i> Regression & Happy Path Testing</div>
+      <div class="skill"><i class="fa-solid fa-user-gear"></i> Administrative Support</div>
+      <div class="skill"><i class="fa-solid fa-ticket"></i> Ticketing Systems</div>
+      <div class="skill"><i class="fa-solid fa-file-lines"></i> Documentation & Reporting</div>
+      <div class="skill"><i class="fa-solid fa-users"></i> Cross-Functional Communication</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tools & Platforms</h2>
+    <div class="skills-grid">
+      <div class="skill"><i class="fa-brands fa-google"></i> Google Workspace</div>
+      <div class="skill"><i class="fa-brands fa-trello"></i> Trello</div>
+      <div class="skill"><i class="fa-brands fa-slack"></i> Slack</div>
+      <div class="skill"><i class="fa-solid fa-video"></i> Zoom</div>
+      <div class="skill"><i class="fa-solid fa-headset"></i> Freshdesk</div>
+      <div class="skill"><i class="fa-solid fa-code-branch"></i> Shortcut</div>
+      <div class="skill"><i class="fa-brands fa-microsoft"></i> Microsoft Office</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <div class="job">
+      <h3>Quality Assurance Web Tester – (Quoterite - Australian based company)</h3>
+      <p>2023 – 2025</p>
+      <ul>
+        <li>Performed functional, regression, UI, and happy path testing on web applications.</li>
+        <li>Documented bugs, test results, and collaborated with dev teams using Shortcut and Freshdesk.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Virtual Admin Assistant – (Quoterite - Australian based company)</h3>
+      <p>2022 – 2023</p>
+      <ul>
+        <li>Provided administrative support, handled emails, scheduled meetings, and managed client documentation using Google Workspace and Microsoft Office tools.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Technical Support / Moderator – Concentrix (Google Account)</h3>
+      <p>01/2020 – 05/2022</p>
+      <ul>
+        <li>Supported multiple Google products, including YouTube, Google Pay, and Google for Families, by resolving user issues via email, phone, and live chat.</li>
+        <li>Delivered accurate and efficient technical support, guiding users through troubleshooting steps for app functionality, account access, and payment-related concerns.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Technical Support – Concentrix (AT&T DirecTV Account)</h3>
+      <p>09/2018 – 01/2020</p>
+      <ul>
+        <li>Provided remote technical support for DirecTV services, resolving issues related to satellite dishes, cable connections, receivers, and remote controls.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Technical Support – Convergys (Microsoft Windows)</h3>
+      <p>06/2018 – 09/2018</p>
+      <ul>
+        <li>Delivered customer support and technical troubleshooting assistance for Microsoft Windows users.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Customer Service Representative – The Results Companies (Assurance Wireless)</h3>
+      <p>09/2016 – 09/2017</p>
+      <ul>
+        <li>Assisted customers with inquiries regarding Assurance Wireless services, account setup, and device troubleshooting.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Character References</h2>
+    <div class="refs-grid">
+      <div class="ref-card">
+        <div class="ref-header">
+          <i class="fa-solid fa-user-tie"></i>
+          <div class="ref-name">Jourelle Bautista</div>
+        </div>
+        <div class="ref-role">Trainer – Workmate, Concentrix</div>
+        <div class="ref-contact">
+          <div><i class="fa-solid fa-phone"></i> <a href="tel:+639055250762">0905 525 0762</a></div>
+          <div><i class="fa-solid fa-envelope"></i> <a href="mailto:jourellebautista15@gmail.com">jourellebautista15@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="ref-card">
+        <div class="ref-header">
+          <i class="fa-solid fa-user-tie"></i>
+          <div class="ref-name">John Ryan Toriales</div>
+        </div>
+        <div class="ref-role">Team Leader – Concentrix</div>
+        <div class="ref-contact">
+          <div><i class="fa-solid fa-phone"></i> <a href="tel:+639951586587">0995 158 6587</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Phone: 09611871825</p>
+    <p>Email: <a href="mailto:roldandeeyow@gmail.com" style="color: #B97C4A; text-decoration: none;">roldandeeyow@gmail.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Roldan Dio. All rights reserved.
+  </footer>
+</body>
+</html>
